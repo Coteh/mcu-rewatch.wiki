@@ -1,0 +1,11 @@
+Welcome to the mcu-rewatch wiki!
+
+# Adding a movie
+
+To add a future MCU film to the web app, perform the following steps:
+
+1. Change the `NUMBER_OF_MCU_MOVIES` constant value in `site/lib/constants`
+- For a new MCU movie, increment the value by one and that new MCU movie will have that incremented value as its "ID"
+1. Add an entry in `build/movie_posters.json` linking the new movie ID to a link to the poster image on IMDb
+
+Once the movie is successfully added, submit a PR to have it added into the main branch. Also feel free to suggest any corrections to the wiki that should be made.
