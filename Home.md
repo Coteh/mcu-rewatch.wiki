@@ -5,7 +5,7 @@ Welcome to the mcu-rewatch wiki!
 To add a future MCU film to the web app, perform the following steps:
 
 1. Change the `NUMBER_OF_MCU_MOVIES` constant value in `site/lib/constants`
-    - For a new MCU movie, increment the value by one and that new MCU movie will have that incremented value as its "ID"
+    - For a new MCU movie, increment the value by one - this will be the "ID" of the new MCU movie
 1. Add an entry in `build/movie_posters.json` linking the new movie ID to a link to the poster image on IMDb
 1. In `site/assets/data/orderings.json`, add a new entry to each respective ordering
 1. In `site/assets/data/movies.json`, add a new entry for the movie
